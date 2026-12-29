@@ -5,25 +5,31 @@
   "include_student_and_graduate": true,
   "target_roles": [
     "Software Development",
+    "Software Engineering",
     "Backend",
     "Frontend",
     "Fullstack",
     "Mobile",
     "AI/ML",
     "Data Science",
+    "Data Engineering",
+    "Data Analysis",
     "Algorithms",
+    "Computer Vision",
+    "Deep Learning",
+    "Generative AI",
     "MLOps",
-    "Software Automation"
+    "Software Automation",
+    "Embedded Software",
+    "Firmware",
+    "Software Validation",
+    "DevOps"
   ],
   "excluded_roles": [
     "Manual QA",
-    "DevOps",
     "Customer Success",
-    "Operations",
-    "Technical Support",
     "Sales",
     "Marketing",
-    "HR",
-    "Finance"
+    "HR"
   ]
 }

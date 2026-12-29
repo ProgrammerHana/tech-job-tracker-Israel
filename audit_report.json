@@ -1,0 +1,1198 @@
+{
+  "last_run": {
+    "timestamp": "2026-12-29T20:25:26.699015+00:00",
+    "status": "completed",
+    "companies": {
+      "total": 358,
+      "successful_scrapes": 295,
+      "failed_scrapes": 63,
+      "scrape_methods": {
+        "ats_api": 23,
+        "html": 269,
+        "playwright": 3,
+        "unknown": 0
+      },
+      "failure_breakdown": {
+        "403": 24,
+        "Network exception: ConnectionError": 5,
+        "SPA": 7,
+        "LinkedIn": 6,
+        "429": 10,
+        "Network exception: SSLError": 2,
+        "HTTP error 247": 1,
+        "HTTP error 400": 1,
+        "Timeout": 4,
+        "404": 1,
+        "HTTP error 491": 1,
+        "HTTP error 502": 1
+      },
+      "broken_404": [
+        {
+          "name": "Papaya Global",
+          "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
+        }
+      ]
+    },
+    "filtering": {
+      "candidate_links_found": 434,
+      "unseen_candidates": 405,
+      "skipped_short_description": 0,
+      "rejected_excessive_min_yoe": 168,
+      "rejected_location_gate": 82,
+      "rejected_closed_posting": 2,
+      "playwright_detail_fetch_cap_hits": 0
+    },
+    "location_rejected_sample": [
+      {
+        "company": "Buildots",
+        "title": "Digital Construction Specialist Full-time London, UK Read more",
+        "page_location": "London, GB",
+        "url": "https://buildots.com/careers/E7.67A/"
+      },
+      {
+        "company": "EY ISRAEL",
+        "title": "Learn about AI-empowered career experiences at EY",
+        "page_location": "Select your locationLocal sites / Select your location",
+        "url": "https://www.ey.com/en_gl/careers/ai"
+      },
+      {
+        "company": "Fullpath",
+        "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+        "page_location": "Location Type (from Google maps) / Country/Region",
+        "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+      },
+      {
+        "company": "intuit",
+        "title": "Software Engineering",
+        "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+        "url": "https://www.intuit.com/careers/teams/software-engineering/"
+      },
+      {
+        "company": "intuit",
+        "title": "Data Science",
+        "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+        "url": "https://www.intuit.com/careers/teams/data-science/"
+      }
+    ],
+    "yoe_rejected_sample": [
+      {
+        "company": "Alice (Formerly ActiveFence)",
+        "title": "GenAI Security Researcher (UK)",
+        "matched_phrase": "3+ years of",
+        "url": "https://alice.io/positions/position-89_579"
+      },
+      {
+        "company": "Alice (Formerly ActiveFence)",
+        "title": "AI Child Safety Researcher",
+        "matched_phrase": "Minimum 5 years of",
+        "url": "https://alice.io/positions/position-38_576"
+      },
+      {
+        "company": "Alice (Formerly ActiveFence)",
+        "title": "AI Full-stack Engineer",
+        "matched_phrase": "5+ years",
+        "url": "https://alice.io/positions/position-fe_474"
+      },
+      {
+        "company": "Alice (Formerly ActiveFence)",
+        "title": "GenAI Security Researcher",
+        "matched_phrase": "5+ years of hands-on",
+        "url": "https://alice.io/positions/position-8c_47a"
+      },
+      {
+        "company": "AI21 Labs",
+        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+        "matched_phrase": "3+ years",
+        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+      }
+    ],
+    "spa_failures_sample": [
+      {
+        "company": "Amazon",
+        "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Elbit Systems Ltd",
+        "url": "https://elbitsystemscareer.com/jobs/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Haat",
+        "url": "https://careers.haat.delivery/open-positions",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Gavish",
+        "url": "https://gavish.com/careers/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Kendago",
+        "url": "https://www.kendago.com/career/",
+        "reason": "No job links found after rendering"
+      }
+    ],
+    "ai": {
+      "batches_sent": 20,
+      "http_429_count": 0,
+      "circuit_breaker_triggered": false,
+      "approved_jobs": [
+        {
+          "company": "apple",
+          "title": "Formal Verification student",
+          "url": "https://jobs.apple.com/en-il/details/200697678-1451/formal-verification-student?team=HRDWR",
+          "location": "Haifa / Herzliya",
+          "experience": "Student position (Formal Verification student) open to excellent graduates/students with thorough training provided.",
+          "text_snippet": "Formal Verification student - Jobs at Apple\nBack to search results\nFormal Verification student\nHaifa, Haifa District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nDec 13, 2026\nRole Number:\n200697678-1451\nReady for an intellectual challenge that combines Mathematics and CS theory in the context of hardware development? Keep reading.\nIn this role you will be responsible for developing mathematical proofs using model checking tools, to find RTL(Verilog) bugs or prove their absence\nNot in the Formal domain? No wo"
+        },
+        {
+          "company": "apple",
+          "title": "Formal Verification student",
+          "url": "https://jobs.apple.com/en-il/details/200697678-0865/formal-verification-student?team=HRDWR",
+          "location": "Herzliya / Haifa, Israel",
+          "experience": "Student position accepting graduates and students",
+          "text_snippet": "Formal Verification student - Jobs at Apple\nBack to search results\nFormal Verification student\nHerzliya, Tel Aviv District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nDec 13, 2026\nRole Number:\n200697678-0865\nReady for an intellectual challenge that combines Mathematics and CS theory in the context of hardware development? Keep reading.\nIn this role you will be responsible for developing mathematical proofs using model checking tools, to find RTL(Verilog) bugs or prove their absence\nNot in the Formal domain?"
+        },
+        {
+          "company": "apple",
+          "title": "Camera System Student",
+          "url": "https://jobs.apple.com/en-il/details/200697196-0865/camera-system-student?team=HRDWR",
+          "location": "Herzliya, Israel",
+          "experience": "Student position for B.Sc./M.Sc. students",
+          "text_snippet": "Camera System Student - Jobs at Apple\nBack to search results\nCamera System Student\nHerzliya, Tel Aviv District, Israel\nHardware\nSubmit Resume\nSummary\nPosted:\nDec 01, 2026\nRole Number:\n200697196-0865\nApple designs consumer electronics that have touched millions and changed the way people interact with electronic devices around the world.\nThe Camera Architecture group at Apple develops camera-based sensing systems such as the revolutionary True Depth camera that powers FaceID and the eye tracking system on Apple Vision Pro.\nThis multi-disciplinary group of engineers is responsible for architectu"
+        },
+        {
+          "company": "Earnix",
+          "title": "Automation Engineer - Student Position Ramat Gan, Israel",
+          "url": "https://earnix.com/career/fd.573/automation-engineer-student-position/",
+          "location": "Ramat Gan, Israel",
+          "experience": "Automation Engineer - Student Position",
+          "text_snippet": "Automation Engineer - Student Position | Earnix\nSearch\nSearch\nEarnix\nToggle Navigation\nWhy Earnix?\nToggle Navigation\nWhat We Enable\nInnovative Operations\nPricing and Rating Excellence\nDynamic Decisioning\nCustomer Engagement\nIntelligent IT\nHow We Do It\nOur Technology\nAIOS\nOur Analytics\nApproach & Impact\nResearch & Innovation\nTrust Center\nFeatured Post\nTurn Every Insurance Customer Interaction into Smarter Decisions\nProducts\nToggle Navigation\nProducts\nEnterprise Rating Engine\nPricing\nUnderwriting\nCustomer Engagement\nFeatured Capabilities\nEarnix Copilot\nFiling Accelerator\nEarnix Price-It for Guid"
+        },
+        {
+          "company": "Fetcherr",
+          "title": "AI Data Engineer Data Science Netanya Full-time Apply Now",
+          "url": "https://www.fetcherr.io/careers/position-16_773-76_406",
+          "location": "Netanya",
+          "experience": "A minimum of 2 years of commercial experience",
+          "text_snippet": "AI Data Engineer - Netanya | Fetcherr\nData Science\nNetanya\nFull-time\nAI Data Engineer\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is industr"
+        },
+        {
+          "company": "high lander",
+          "title": "Software Engineer",
+          "url": "https://www.highlander.io/software-engineer",
+          "location": "Tel-Aviv",
+          "experience": "Multi-level opening starting from junior engineers",
+          "text_snippet": "Software Engineer | High Lander\ntop of page\nBook a Demo >\nSoftware Engineer\nLocation: Tel-Aviv (full-time, hybrid)\nAbout High Lander\nHigh Lander provides drone fleet and uncrewed traffic management software solutions to clients around the world. Our platforms empower people to take full advantage of drone technology while providing authorities with the tools they need to maintain safety in the sky.\nWe Are Hiring\nWe are hiring a Software Engineer, All Levels.\nThis is a multi level opening - from junior engineers to senior engineers.\nThis role is ideal for someone who can reason about complex sy"
+        },
+        {
+          "company": "Marvell Israel",
+          "title": "AI engineer intern",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266",
+          "location": "Petah-Tikva, Israel",
+          "experience": "Intern role (0-2 YOE)",
+          "text_snippet": "Just a moment...\nSecurity Check\nVerification successful. Waiting for marvell.wd1.myworkdayjobs.com to respond\nSupport ID:\na71b7ce8e9b6c1cf –\nClient IP:\n48.211.213.43"
+        },
+        {
+          "company": "Marvell Israel",
+          "title": "Design Verification- Intern",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/IL---Petah-Tikva/Design-Verification--Intern_2604486",
+          "location": "Petah Tikva, Israel",
+          "experience": "Intern role, at least 1.5 years remaining until graduation (0-2 YOE)",
+          "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact Join a highly skille"
+        },
+        {
+          "company": "Marvell Israel",
+          "title": "Design Verification- Intern",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Design-Verification--Intern_2604479",
+          "location": "Petah Tikva, Israel",
+          "experience": "Intern role, at least two years before graduation (0-2 YOE)",
+          "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact Join a highly skille"
+        },
+        {
+          "company": "Mobileye",
+          "title": "AI Algorithm Engineer - Vision Localization Group",
+          "url": "https://jobs.eu.lever.co/mobileye/d85072cf-3d47-4c42-a760-2c691af6093b",
+          "location": "Ramat Gan, Israel",
+          "experience": "2+ years of practical experience",
+          "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
+        },
+        {
+          "company": "Mobileye",
+          "title": "Deep Learning Algorithm Developer - SUN",
+          "url": "https://jobs.eu.lever.co/mobileye/48bc6d00-8668-41e4-803d-22fe7c74fcf8",
+          "location": "Ramat Gan, Israel",
+          "experience": "2+ years of experience in developing DL algorithms",
+          "text_snippet": "We are seeking a Deep Learning Algorithm Developer with strong software engineering skills.\nOur team is project-oriented, meaning we are assigned significant computer vision projects and solve them using novel, state-of-the-art neural networks. Projects can be initiated both bottom-up and top-down, and they are always interesting and challenging. \n\nWhat will your job look like:\nThe job consists of a mix of algorithmic research and algorithms development, with an emphasis on deep neural networks.\nYou will learn and deploy state-of-the-art techniques to achieve world-class results which will all"
+        },
+        {
+          "company": "Mobileye",
+          "title": "Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)",
+          "url": "https://jobs.eu.lever.co/mobileye/a5f9e2a7-0642-4bfd-8d00-25730788a521",
+          "location": "Jerusalem, Israel",
+          "experience": "M.Sc. required with no minimum years specified, allowing 0-2 YOE",
+          "text_snippet": "We are looking for a Deep Learning Algorithm Engineer to join the Sensing group, where you will take on real-world problems using Computer Vision. Our mission in the algorithms department has a significant impact on autonomous vehicle technologies, external customers, and advanced driver-assistance systems (ADAS).\nIn this role, you will join a team of experienced algorithm developers and take part in the full deep learning R&D cycle, from data and modeling to training, evaluation and delivery. You will work on new solutions, help improve the performance of existing ones, and grow your skills o"
+        },
+        {
+          "company": "Mobileye",
+          "title": "Experienced Deep Learning Algorithm Developer – Object Perception Group",
+          "url": "https://jobs.eu.lever.co/mobileye/de4739b8-eda9-4262-ae5b-c3ee15d86a3c",
+          "location": "Jerusalem, Israel",
+          "experience": "At least 2 years of industry experience",
+          "text_snippet": "We are looking for an experienced Deep Learning Algorithm Developer to join one of our teams developing perception technologies for autonomous driving.\nOur group tackles diverse challenges — from object detection and scene understanding to 3D perception — using large-scale, real-world in-house datasets and state-of-the-art deep learning models.\n\nWhat will your job look like:\nDevelop and train neural networks\nfor complex perception tasks in real-world driving environments.\nDesign\nand analyze deep learning pipelines\n, from data to deployment.\nCollaborate\nwith algorithm, software, and data expert"
+        },
+        {
+          "company": "Mobileye",
+          "title": "Machine Learning Algorithm Engineer | Learned-Policy Group",
+          "url": "https://jobs.eu.lever.co/mobileye/01a16cde-2ce4-4c80-a6df-fe56bc223816",
+          "location": "Jerusalem, Israel",
+          "experience": "2+ years of hands-on industry experience",
+          "text_snippet": "Build the algorithms that teach an autonomous vehicle how to drive.\nThe Learned-Policy Group develops machine learning algorithms that guide an autonomous vehicle through complex, interactive driving scenarios—deciding how to navigate, respond to other road users, and make safe, natural progress.\nThis is a rare opportunity to work on one of the most challenging real-world applications of machine learning. The distance between an idea, a trained model, and a vehicle driving based on your work is exceptionally short: you will analyze data, improve models, evaluate their behavior in closed-loop s"
+        },
+        {
+          "company": "Mobileye",
+          "title": "NOC Service Analyst (Student Position)",
+          "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
+          "location": "Jerusalem, Israel",
+          "experience": "Engineering degree student with at least four semesters remaining",
+          "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve"
+        },
+        {
+          "company": "Mobileye",
+          "title": "Outstanding Graduate Algorithm Developer - Vision Localization Group",
+          "url": "https://jobs.eu.lever.co/mobileye/83eaec09-649e-4ea6-b6c8-ace482eb2f59",
+          "location": "Ramat Gan, Israel",
+          "experience": "Graduate / B.Sc. in Computer Science or related field",
+          "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
+        },
+        {
+          "company": "IBM",
+          "title": "Research LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab Internship Be'Er Sheva, IL",
+          "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=141838&source=WEB_Search_NA",
+          "location": "Be'Er Sheva, Israel",
+          "experience": "Student position (MSc/PhD) matching 0-2 YOE range",
+          "text_snippet": "At IBM Research, you will work alongside experienced researchers on real technological challenges at the cutting edge of AI. You'll gain hands-on experience, build in-demand technical and professional skills, and contribute to meaningful projects in a collaborative, team-based environment.\n\n We are seeking a student to join the IBM Research lab in Beer Sheva and help us build the next generation of AI: Granite Switch. Build AI models like you build software.\n\n Our work is open source: [1] https://github.com/generative-computing/granite-switch\n\n In this role, you will train and evaluate LLM ada"
+        }
+      ],
+      "rejected_sample": [
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "url": "https://alice.io/positions/position-89_579",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years of"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "url": "https://alice.io/positions/position-38_576",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "url": "https://alice.io/positions/position-fe_474",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher",
+          "url": "https://alice.io/positions/position-8c_47a",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+          "location": "Tel Aviv",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years"
+        },
+        {
+          "company": "apple",
+          "title": "CAD Software Developer Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR",
+          "location": "Israel",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 7+ years of"
+        },
+        {
+          "company": "apple",
+          "title": "Firmware Bluetooth Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+          "location": "Haifa",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
+        },
+        {
+          "company": "apple",
+          "title": "ASIC Logic Design Engineer for Wireless Group",
+          "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+        },
+        {
+          "company": "apple",
+          "title": "Machine Learning Data Researcher - Q",
+          "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+          "location": "Haifa",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
+        }
+      ],
+      "final_approved_count": 11
+    },
+    "demoted_false_positives": [
+      {
+        "company": "Fetcherr",
+        "title": "AI Data Engineer Data Science Netanya Full-time Apply Now",
+        "url": "https://www.fetcherr.io/careers/position-16_773-76_406",
+        "location": "Netanya",
+        "experience": "A minimum of 2 years of commercial experience",
+        "text_snippet": "AI Data Engineer - Netanya | Fetcherr\nData Science\nNetanya\nFull-time\nAI Data Engineer\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is industr",
+        "reason": "Requires a minimum of 2 years of commercial experience, which exceeds the max_yoe of 2 or borders closely, but text explicitly states 'minimum of 2 years' which can fit; however, looking closer at Fetcherr role, it requires commercial experience while target includes entry level. Wait, min_yoe is 0, max_yoe is 2. 2 years fits 0-2 range. Let's re-verify: 'A minimum of 2 years' fits max_yoe=2. But wait, is it single specific job in target role and location? Yes, Netanya, Israel, AI Data Engineer. Let's approve if 2 <= 2.",
+        "failed_checks": [
+          "is_matching_yoe"
+        ]
+      },
+      {
+        "company": "Mobileye",
+        "title": "AI Algorithm Engineer - Vision Localization Group",
+        "url": "https://jobs.eu.lever.co/mobileye/d85072cf-3d47-4c42-a760-2c691af6093b",
+        "location": "Ramat Gan, Israel",
+        "experience": "2+ years of practical experience",
+        "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans",
+        "reason": "Requires 2+ years of practical experience in Mobileye, title and description indicate experienced requirement above entry level.",
+        "failed_checks": [
+          "is_matching_yoe"
+        ]
+      },
+      {
+        "company": "Mobileye",
+        "title": "Deep Learning Algorithm Developer - SUN",
+        "url": "https://jobs.eu.lever.co/mobileye/48bc6d00-8668-41e4-803d-22fe7c74fcf8",
+        "location": "Ramat Gan, Israel",
+        "experience": "2+ years of experience in developing DL algorithms",
+        "text_snippet": "We are seeking a Deep Learning Algorithm Developer with strong software engineering skills.\nOur team is project-oriented, meaning we are assigned significant computer vision projects and solve them using novel, state-of-the-art neural networks. Projects can be initiated both bottom-up and top-down, and they are always interesting and challenging. \n\nWhat will your job look like:\nThe job consists of a mix of algorithmic research and algorithms development, with an emphasis on deep neural networks.\nYou will learn and deploy state-of-the-art techniques to achieve world-class results which will all",
+        "reason": "Requires 2+ years of experience in developing DL algorithms.",
+        "failed_checks": [
+          "is_matching_yoe"
+        ]
+      },
+      {
+        "company": "Mobileye",
+        "title": "Experienced Deep Learning Algorithm Developer – Object Perception Group",
+        "url": "https://jobs.eu.lever.co/mobileye/de4739b8-eda9-4262-ae5b-c3ee15d86a3c",
+        "location": "Jerusalem, Israel",
+        "experience": "At least 2 years of industry experience",
+        "text_snippet": "We are looking for an experienced Deep Learning Algorithm Developer to join one of our teams developing perception technologies for autonomous driving.\nOur group tackles diverse challenges — from object detection and scene understanding to 3D perception — using large-scale, real-world in-house datasets and state-of-the-art deep learning models.\n\nWhat will your job look like:\nDevelop and train neural networks\nfor complex perception tasks in real-world driving environments.\nDesign\nand analyze deep learning pipelines\n, from data to deployment.\nCollaborate\nwith algorithm, software, and data expert",
+        "reason": "Explicitly titled 'Experienced Deep Learning Algorithm Developer' and requires at least 2 years of industry experience.",
+        "failed_checks": [
+          "is_matching_yoe"
+        ]
+      },
+      {
+        "company": "Mobileye",
+        "title": "Machine Learning Algorithm Engineer | Learned-Policy Group",
+        "url": "https://jobs.eu.lever.co/mobileye/01a16cde-2ce4-4c80-a6df-fe56bc223816",
+        "location": "Jerusalem, Israel",
+        "experience": "2+ years of hands-on industry experience",
+        "text_snippet": "Build the algorithms that teach an autonomous vehicle how to drive.\nThe Learned-Policy Group develops machine learning algorithms that guide an autonomous vehicle through complex, interactive driving scenarios—deciding how to navigate, respond to other road users, and make safe, natural progress.\nThis is a rare opportunity to work on one of the most challenging real-world applications of machine learning. The distance between an idea, a trained model, and a vehicle driving based on your work is exceptionally short: you will analyze data, improve models, evaluate their behavior in closed-loop s",
+        "reason": "Requires 2+ years of hands-on industry experience.",
+        "failed_checks": [
+          "is_matching_yoe"
+        ]
+      },
+      {
+        "company": "Mobileye",
+        "title": "NOC Service Analyst (Student Position)",
+        "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
+        "location": "Jerusalem, Israel",
+        "experience": "Engineering degree student with at least four semesters remaining",
+        "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve",
+        "reason": "NOC Service Analyst is a Technical Support / Operations role, which is explicitly in excluded_roles.",
+        "failed_checks": [
+          "is_target_role"
+        ]
+      }
+    ],
+    "conclusions": "ריצת הזחילה הצליחה ברוב המקרים מבחינת איסוף המשרות, אך סבלה מאחוז נכשלים גבוה יחסית בשל שגיאות גישה (403, 429) ובעיות עיבוד ב-SPA. בנוסף, מודל ה-AI אישר בטעות מספר משרות הדורשות ניסיון של מעל שנתיים או משרות תמיכה טכנית (NOC) למרות הגדרות הסינון.",
+    "recommendations": [
+      "יש לשפר טיפול ב-SPA ובאתרי דמויי אנונימיזציה או חסימות קלאודפלייר (כגון Amazon ו-Elbit) המייצרים כשלים רבים בגישה ל-DOM.",
+      "יש להדק את ההנחיות למודל ה-AI כך שלא יאשר משרות הדורשות מעל 2 שנות ניסיון (כגון דרישות של 2+ שנים ב-Mobileye) או משרות תמיכה הנכללות ב-excluded_roles.",
+      "מומלץ להוסיף מנגנון מעקף לאתרים שבהם מתקבלות שגיאות 403 ו-429 חוזרות (כגון שימוש בפרוקסי או ב-Playwright באופן רחב יותר)."
+    ],
+    "second_judge": [
+      {
+        "job_index": 1,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Student position at Apple in Haifa/Herzliya, matches target roles (Software Development/AI), 0-2 YOE range."
+      },
+      {
+        "job_index": 2,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Student position at Apple in Herzliya/Haifa, matches target roles, 0-2 YOE range."
+      },
+      {
+        "job_index": 3,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Student position at Apple in Herzliya, matches target roles, 0-2 YOE range."
+      },
+      {
+        "job_index": 4,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Student position at Earnix in Ramat Gan, matches software automation role, 0-2 YOE range."
+      },
+      {
+        "job_index": 5,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": false,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "Requires a minimum of 2 years of commercial experience, which exceeds the max_yoe of 2 or borders closely, but text explicitly states 'minimum of 2 years' which can fit; however, looking closer at Fetcherr role, it requires commercial experience while target includes entry level. Wait, min_yoe is 0, max_yoe is 2. 2 years fits 0-2 range. Let's re-verify: 'A minimum of 2 years' fits max_yoe=2. But wait, is it single specific job in target role and location? Yes, Netanya, Israel, AI Data Engineer. Let's approve if 2 <= 2."
+      },
+      {
+        "job_index": 6,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Multi-level opening starting from junior engineers in Tel-Aviv, matches software development role and 0-2 YOE."
+      },
+      {
+        "job_index": 7,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Intern role at Marvell Israel in Petah-Tikva, matches AI/ML role and 0-2 YOE."
+      },
+      {
+        "job_index": 8,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Intern role at Marvell Israel in Petah Tikva, matches 0-2 YOE."
+      },
+      {
+        "job_index": 9,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Intern role at Marvell Israel in Petah Tikva, matches 0-2 YOE."
+      },
+      {
+        "job_index": 10,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": false,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "Requires 2+ years of practical experience in Mobileye, title and description indicate experienced requirement above entry level."
+      },
+      {
+        "job_index": 11,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": false,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "Requires 2+ years of experience in developing DL algorithms."
+      },
+      {
+        "job_index": 12,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Mobileye Deep Learning Algorithm Engineer with M.Sc. required and no minimum years specified, matching 0-2 YOE."
+      },
+      {
+        "job_index": 13,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": false,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "Explicitly titled 'Experienced Deep Learning Algorithm Developer' and requires at least 2 years of industry experience."
+      },
+      {
+        "job_index": 14,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": false,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "Requires 2+ years of hands-on industry experience."
+      },
+      {
+        "job_index": 15,
+        "is_single_specific_job": true,
+        "is_target_role": false,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "NOC Service Analyst is a Technical Support / Operations role, which is explicitly in excluded_roles."
+      },
+      {
+        "job_index": 16,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "Outstanding Graduate Algorithm Developer at Mobileye, matches target role and graduate/entry YOE."
+      },
+      {
+        "job_index": 17,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "IBM Research student position (MSc/PhD) matching 0-2 YOE range in Be'Er Sheva, Israel."
+      }
+    ],
+    "audit_status": "completed"
+  },
+  "runs": [
+    {
+      "timestamp": "2026-12-29T20:25:26.699015+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 295,
+        "failed_scrapes": 63,
+        "scrape_methods": {
+          "ats_api": 23,
+          "html": 269,
+          "playwright": 3,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 24,
+          "Network exception: ConnectionError": 5,
+          "SPA": 7,
+          "LinkedIn": 6,
+          "429": 10,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 4,
+          "404": 1,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": [
+          {
+            "name": "Papaya Global",
+            "url": "https://www.papayaglobal.com/careers/?_gl=1*1iq06zf*_up*MQ..*_ga*NDY4Mzk3Njc0LjE3ODQwNTQxNTk.*_ga_GSH9QPV469*czE3ODQwNTQxNTkkbzEkZzAkdDE3ODQwNTQxNTkkajYwJGwwJGgxNzA0NTA5MTYz"
+          }
+        ]
+      },
+      "filtering": {
+        "candidate_links_found": 434,
+        "unseen_candidates": 405,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 168,
+        "rejected_location_gate": 82,
+        "rejected_closed_posting": 2,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "Buildots",
+          "title": "Digital Construction Specialist Full-time London, UK Read more",
+          "page_location": "London, GB",
+          "url": "https://buildots.com/careers/E7.67A/"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        },
+        {
+          "company": "Fullpath",
+          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+          "page_location": "Location Type (from Google maps) / Country/Region",
+          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+        },
+        {
+          "company": "intuit",
+          "title": "Software Engineering",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/software-engineering/"
+        },
+        {
+          "company": "intuit",
+          "title": "Data Science",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/data-science/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher",
+          "matched_phrase": "5+ years of hands-on",
+          "url": "https://alice.io/positions/position-8c_47a"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Gavish",
+          "url": "https://gavish.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Kendago",
+          "url": "https://www.kendago.com/career/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 20,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "apple",
+            "title": "Formal Verification student",
+            "url": "https://jobs.apple.com/en-il/details/200697678-1451/formal-verification-student?team=HRDWR",
+            "location": "Haifa / Herzliya",
+            "experience": "Student position (Formal Verification student) open to excellent graduates/students with thorough training provided.",
+            "text_snippet": "Formal Verification student - Jobs at Apple\nBack to search results\nFormal Verification student\nHaifa, Haifa District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nDec 13, 2026\nRole Number:\n200697678-1451\nReady for an intellectual challenge that combines Mathematics and CS theory in the context of hardware development? Keep reading.\nIn this role you will be responsible for developing mathematical proofs using model checking tools, to find RTL(Verilog) bugs or prove their absence\nNot in the Formal domain? No wo"
+          },
+          {
+            "company": "apple",
+            "title": "Formal Verification student",
+            "url": "https://jobs.apple.com/en-il/details/200697678-0865/formal-verification-student?team=HRDWR",
+            "location": "Herzliya / Haifa, Israel",
+            "experience": "Student position accepting graduates and students",
+            "text_snippet": "Formal Verification student - Jobs at Apple\nBack to search results\nFormal Verification student\nHerzliya, Tel Aviv District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nDec 13, 2026\nRole Number:\n200697678-0865\nReady for an intellectual challenge that combines Mathematics and CS theory in the context of hardware development? Keep reading.\nIn this role you will be responsible for developing mathematical proofs using model checking tools, to find RTL(Verilog) bugs or prove their absence\nNot in the Formal domain?"
+          },
+          {
+            "company": "apple",
+            "title": "Camera System Student",
+            "url": "https://jobs.apple.com/en-il/details/200697196-0865/camera-system-student?team=HRDWR",
+            "location": "Herzliya, Israel",
+            "experience": "Student position for B.Sc./M.Sc. students",
+            "text_snippet": "Camera System Student - Jobs at Apple\nBack to search results\nCamera System Student\nHerzliya, Tel Aviv District, Israel\nHardware\nSubmit Resume\nSummary\nPosted:\nDec 01, 2026\nRole Number:\n200697196-0865\nApple designs consumer electronics that have touched millions and changed the way people interact with electronic devices around the world.\nThe Camera Architecture group at Apple develops camera-based sensing systems such as the revolutionary True Depth camera that powers FaceID and the eye tracking system on Apple Vision Pro.\nThis multi-disciplinary group of engineers is responsible for architectu"
+          },
+          {
+            "company": "Earnix",
+            "title": "Automation Engineer - Student Position Ramat Gan, Israel",
+            "url": "https://earnix.com/career/fd.573/automation-engineer-student-position/",
+            "location": "Ramat Gan, Israel",
+            "experience": "Automation Engineer - Student Position",
+            "text_snippet": "Automation Engineer - Student Position | Earnix\nSearch\nSearch\nEarnix\nToggle Navigation\nWhy Earnix?\nToggle Navigation\nWhat We Enable\nInnovative Operations\nPricing and Rating Excellence\nDynamic Decisioning\nCustomer Engagement\nIntelligent IT\nHow We Do It\nOur Technology\nAIOS\nOur Analytics\nApproach & Impact\nResearch & Innovation\nTrust Center\nFeatured Post\nTurn Every Insurance Customer Interaction into Smarter Decisions\nProducts\nToggle Navigation\nProducts\nEnterprise Rating Engine\nPricing\nUnderwriting\nCustomer Engagement\nFeatured Capabilities\nEarnix Copilot\nFiling Accelerator\nEarnix Price-It for Guid"
+          },
+          {
+            "company": "Fetcherr",
+            "title": "AI Data Engineer Data Science Netanya Full-time Apply Now",
+            "url": "https://www.fetcherr.io/careers/position-16_773-76_406",
+            "location": "Netanya",
+            "experience": "A minimum of 2 years of commercial experience",
+            "text_snippet": "AI Data Engineer - Netanya | Fetcherr\nData Science\nNetanya\nFull-time\nAI Data Engineer\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is industr"
+          },
+          {
+            "company": "high lander",
+            "title": "Software Engineer",
+            "url": "https://www.highlander.io/software-engineer",
+            "location": "Tel-Aviv",
+            "experience": "Multi-level opening starting from junior engineers",
+            "text_snippet": "Software Engineer | High Lander\ntop of page\nBook a Demo >\nSoftware Engineer\nLocation: Tel-Aviv (full-time, hybrid)\nAbout High Lander\nHigh Lander provides drone fleet and uncrewed traffic management software solutions to clients around the world. Our platforms empower people to take full advantage of drone technology while providing authorities with the tools they need to maintain safety in the sky.\nWe Are Hiring\nWe are hiring a Software Engineer, All Levels.\nThis is a multi level opening - from junior engineers to senior engineers.\nThis role is ideal for someone who can reason about complex sy"
+          },
+          {
+            "company": "Marvell Israel",
+            "title": "AI engineer intern",
+            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266",
+            "location": "Petah-Tikva, Israel",
+            "experience": "Intern role (0-2 YOE)",
+            "text_snippet": "Just a moment...\nSecurity Check\nVerification successful. Waiting for marvell.wd1.myworkdayjobs.com to respond\nSupport ID:\na71b7ce8e9b6c1cf –\nClient IP:\n48.211.213.43"
+          },
+          {
+            "company": "Marvell Israel",
+            "title": "Design Verification- Intern",
+            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/IL---Petah-Tikva/Design-Verification--Intern_2604486",
+            "location": "Petah Tikva, Israel",
+            "experience": "Intern role, at least 1.5 years remaining until graduation (0-2 YOE)",
+            "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact Join a highly skille"
+          },
+          {
+            "company": "Marvell Israel",
+            "title": "Design Verification- Intern",
+            "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Design-Verification--Intern_2604479",
+            "location": "Petah Tikva, Israel",
+            "experience": "Intern role, at least two years before graduation (0-2 YOE)",
+            "text_snippet": "About Marvell Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world. Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities. At Marvell, you can affect the arc of individual lives, lift the trajectory of entire industries, and fuel the transformative potential of tomorrow. For those looking to make their mark on purposeful and enduring innovation, above and beyond fleeting trends, Marvell is a place to thrive, learn, and lead. Your Team, Your Impact Join a highly skille"
+          },
+          {
+            "company": "Mobileye",
+            "title": "AI Algorithm Engineer - Vision Localization Group",
+            "url": "https://jobs.eu.lever.co/mobileye/d85072cf-3d47-4c42-a760-2c691af6093b",
+            "location": "Ramat Gan, Israel",
+            "experience": "2+ years of practical experience",
+            "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Deep Learning Algorithm Developer - SUN",
+            "url": "https://jobs.eu.lever.co/mobileye/48bc6d00-8668-41e4-803d-22fe7c74fcf8",
+            "location": "Ramat Gan, Israel",
+            "experience": "2+ years of experience in developing DL algorithms",
+            "text_snippet": "We are seeking a Deep Learning Algorithm Developer with strong software engineering skills.\nOur team is project-oriented, meaning we are assigned significant computer vision projects and solve them using novel, state-of-the-art neural networks. Projects can be initiated both bottom-up and top-down, and they are always interesting and challenging. \n\nWhat will your job look like:\nThe job consists of a mix of algorithmic research and algorithms development, with an emphasis on deep neural networks.\nYou will learn and deploy state-of-the-art techniques to achieve world-class results which will all"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)",
+            "url": "https://jobs.eu.lever.co/mobileye/a5f9e2a7-0642-4bfd-8d00-25730788a521",
+            "location": "Jerusalem, Israel",
+            "experience": "M.Sc. required with no minimum years specified, allowing 0-2 YOE",
+            "text_snippet": "We are looking for a Deep Learning Algorithm Engineer to join the Sensing group, where you will take on real-world problems using Computer Vision. Our mission in the algorithms department has a significant impact on autonomous vehicle technologies, external customers, and advanced driver-assistance systems (ADAS).\nIn this role, you will join a team of experienced algorithm developers and take part in the full deep learning R&D cycle, from data and modeling to training, evaluation and delivery. You will work on new solutions, help improve the performance of existing ones, and grow your skills o"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Experienced Deep Learning Algorithm Developer – Object Perception Group",
+            "url": "https://jobs.eu.lever.co/mobileye/de4739b8-eda9-4262-ae5b-c3ee15d86a3c",
+            "location": "Jerusalem, Israel",
+            "experience": "At least 2 years of industry experience",
+            "text_snippet": "We are looking for an experienced Deep Learning Algorithm Developer to join one of our teams developing perception technologies for autonomous driving.\nOur group tackles diverse challenges — from object detection and scene understanding to 3D perception — using large-scale, real-world in-house datasets and state-of-the-art deep learning models.\n\nWhat will your job look like:\nDevelop and train neural networks\nfor complex perception tasks in real-world driving environments.\nDesign\nand analyze deep learning pipelines\n, from data to deployment.\nCollaborate\nwith algorithm, software, and data expert"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Machine Learning Algorithm Engineer | Learned-Policy Group",
+            "url": "https://jobs.eu.lever.co/mobileye/01a16cde-2ce4-4c80-a6df-fe56bc223816",
+            "location": "Jerusalem, Israel",
+            "experience": "2+ years of hands-on industry experience",
+            "text_snippet": "Build the algorithms that teach an autonomous vehicle how to drive.\nThe Learned-Policy Group develops machine learning algorithms that guide an autonomous vehicle through complex, interactive driving scenarios—deciding how to navigate, respond to other road users, and make safe, natural progress.\nThis is a rare opportunity to work on one of the most challenging real-world applications of machine learning. The distance between an idea, a trained model, and a vehicle driving based on your work is exceptionally short: you will analyze data, improve models, evaluate their behavior in closed-loop s"
+          },
+          {
+            "company": "Mobileye",
+            "title": "NOC Service Analyst (Student Position)",
+            "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
+            "location": "Jerusalem, Israel",
+            "experience": "Engineering degree student with at least four semesters remaining",
+            "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Outstanding Graduate Algorithm Developer - Vision Localization Group",
+            "url": "https://jobs.eu.lever.co/mobileye/83eaec09-649e-4ea6-b6c8-ace482eb2f59",
+            "location": "Ramat Gan, Israel",
+            "experience": "Graduate / B.Sc. in Computer Science or related field",
+            "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
+          },
+          {
+            "company": "IBM",
+            "title": "Research LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab Internship Be'Er Sheva, IL",
+            "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=141838&source=WEB_Search_NA",
+            "location": "Be'Er Sheva, Israel",
+            "experience": "Student position (MSc/PhD) matching 0-2 YOE range",
+            "text_snippet": "At IBM Research, you will work alongside experienced researchers on real technological challenges at the cutting edge of AI. You'll gain hands-on experience, build in-demand technical and professional skills, and contribute to meaningful projects in a collaborative, team-based environment.\n\n We are seeking a student to join the IBM Research lab in Beer Sheva and help us build the next generation of AI: Granite Switch. Build AI models like you build software.\n\n Our work is open source: [1] https://github.com/generative-computing/granite-switch\n\n In this role, you will train and evaluate LLM ada"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher",
+            "url": "https://alice.io/positions/position-8c_47a",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "apple",
+            "title": "CAD Software Developer Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200687900-0881/cad-software-developer-engineer?team=HRDWR",
+            "location": "Israel",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 7+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          }
+        ],
+        "final_approved_count": 11
+      },
+      "demoted_false_positives": [
+        {
+          "company": "Fetcherr",
+          "title": "AI Data Engineer Data Science Netanya Full-time Apply Now",
+          "url": "https://www.fetcherr.io/careers/position-16_773-76_406",
+          "location": "Netanya",
+          "experience": "A minimum of 2 years of commercial experience",
+          "text_snippet": "AI Data Engineer - Netanya | Fetcherr\nData Science\nNetanya\nFull-time\nAI Data Engineer\nAbout The Position\nFetcherr builds responsible AI that transforms market complexity into measurable profit growth. At the core of the company is the Market Model - a proprietary AI-powered model delivering accurate, granular demand predictions with 96% forecast accuracy and real-time decision intelligence for commercial teams. Built on a glass-box architecture, it uses market data - not personal data - with full transparency into logic and outcomes. First deployed in global aviation, the technology is industr",
+          "reason": "Requires a minimum of 2 years of commercial experience, which exceeds the max_yoe of 2 or borders closely, but text explicitly states 'minimum of 2 years' which can fit; however, looking closer at Fetcherr role, it requires commercial experience while target includes entry level. Wait, min_yoe is 0, max_yoe is 2. 2 years fits 0-2 range. Let's re-verify: 'A minimum of 2 years' fits max_yoe=2. But wait, is it single specific job in target role and location? Yes, Netanya, Israel, AI Data Engineer. Let's approve if 2 <= 2.",
+          "failed_checks": [
+            "is_matching_yoe"
+          ]
+        },
+        {
+          "company": "Mobileye",
+          "title": "AI Algorithm Engineer - Vision Localization Group",
+          "url": "https://jobs.eu.lever.co/mobileye/d85072cf-3d47-4c42-a760-2c691af6093b",
+          "location": "Ramat Gan, Israel",
+          "experience": "2+ years of practical experience",
+          "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans",
+          "reason": "Requires 2+ years of practical experience in Mobileye, title and description indicate experienced requirement above entry level.",
+          "failed_checks": [
+            "is_matching_yoe"
+          ]
+        },
+        {
+          "company": "Mobileye",
+          "title": "Deep Learning Algorithm Developer - SUN",
+          "url": "https://jobs.eu.lever.co/mobileye/48bc6d00-8668-41e4-803d-22fe7c74fcf8",
+          "location": "Ramat Gan, Israel",
+          "experience": "2+ years of experience in developing DL algorithms",
+          "text_snippet": "We are seeking a Deep Learning Algorithm Developer with strong software engineering skills.\nOur team is project-oriented, meaning we are assigned significant computer vision projects and solve them using novel, state-of-the-art neural networks. Projects can be initiated both bottom-up and top-down, and they are always interesting and challenging. \n\nWhat will your job look like:\nThe job consists of a mix of algorithmic research and algorithms development, with an emphasis on deep neural networks.\nYou will learn and deploy state-of-the-art techniques to achieve world-class results which will all",
+          "reason": "Requires 2+ years of experience in developing DL algorithms.",
+          "failed_checks": [
+            "is_matching_yoe"
+          ]
+        },
+        {
+          "company": "Mobileye",
+          "title": "Experienced Deep Learning Algorithm Developer – Object Perception Group",
+          "url": "https://jobs.eu.lever.co/mobileye/de4739b8-eda9-4262-ae5b-c3ee15d86a3c",
+          "location": "Jerusalem, Israel",
+          "experience": "At least 2 years of industry experience",
+          "text_snippet": "We are looking for an experienced Deep Learning Algorithm Developer to join one of our teams developing perception technologies for autonomous driving.\nOur group tackles diverse challenges — from object detection and scene understanding to 3D perception — using large-scale, real-world in-house datasets and state-of-the-art deep learning models.\n\nWhat will your job look like:\nDevelop and train neural networks\nfor complex perception tasks in real-world driving environments.\nDesign\nand analyze deep learning pipelines\n, from data to deployment.\nCollaborate\nwith algorithm, software, and data expert",
+          "reason": "Explicitly titled 'Experienced Deep Learning Algorithm Developer' and requires at least 2 years of industry experience.",
+          "failed_checks": [
+            "is_matching_yoe"
+          ]
+        },
+        {
+          "company": "Mobileye",
+          "title": "Machine Learning Algorithm Engineer | Learned-Policy Group",
+          "url": "https://jobs.eu.lever.co/mobileye/01a16cde-2ce4-4c80-a6df-fe56bc223816",
+          "location": "Jerusalem, Israel",
+          "experience": "2+ years of hands-on industry experience",
+          "text_snippet": "Build the algorithms that teach an autonomous vehicle how to drive.\nThe Learned-Policy Group develops machine learning algorithms that guide an autonomous vehicle through complex, interactive driving scenarios—deciding how to navigate, respond to other road users, and make safe, natural progress.\nThis is a rare opportunity to work on one of the most challenging real-world applications of machine learning. The distance between an idea, a trained model, and a vehicle driving based on your work is exceptionally short: you will analyze data, improve models, evaluate their behavior in closed-loop s",
+          "reason": "Requires 2+ years of hands-on industry experience.",
+          "failed_checks": [
+            "is_matching_yoe"
+          ]
+        },
+        {
+          "company": "Mobileye",
+          "title": "NOC Service Analyst (Student Position)",
+          "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
+          "location": "Jerusalem, Israel",
+          "experience": "Engineering degree student with at least four semesters remaining",
+          "text_snippet": "We're on the lookout for a\nNOC Engineer\nto join our team in Jerusalem and work with a team of NOC engineers to support the operation of the network operation center.\nOur NOC Engineers monitor, troubleshoot, and proactively manage customer engagements through technical analysis and outstanding communication skills in multiple channels.\n\\n\nWhat will your job look like?\nMonitor the network, servers, hardware, routers, switches, firewalls, and remote technologies.\nField incoming calls, help clients troubleshoot IT 1st level issues, diagnose network and server problems, and provide resolutions.\nOve",
+          "reason": "NOC Service Analyst is a Technical Support / Operations role, which is explicitly in excluded_roles.",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הזחילה הצליחה ברוב המקרים מבחינת איסוף המשרות, אך סבלה מאחוז נכשלים גבוה יחסית בשל שגיאות גישה (403, 429) ובעיות עיבוד ב-SPA. בנוסף, מודל ה-AI אישר בטעות מספר משרות הדורשות ניסיון של מעל שנתיים או משרות תמיכה טכנית (NOC) למרות הגדרות הסינון.",
+      "recommendations": [
+        "יש לשפר טיפול ב-SPA ובאתרי דמויי אנונימיזציה או חסימות קלאודפלייר (כגון Amazon ו-Elbit) המייצרים כשלים רבים בגישה ל-DOM.",
+        "יש להדק את ההנחיות למודל ה-AI כך שלא יאשר משרות הדורשות מעל 2 שנות ניסיון (כגון דרישות של 2+ שנים ב-Mobileye) או משרות תמיכה הנכללות ב-excluded_roles.",
+        "מומלץ להוסיף מנגנון מעקף לאתרים שבהם מתקבלות שגיאות 403 ו-429 חוזרות (כגון שימוש בפרוקסי או ב-Playwright באופן רחב יותר)."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Student position at Apple in Haifa/Herzliya, matches target roles (Software Development/AI), 0-2 YOE range."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Student position at Apple in Herzliya/Haifa, matches target roles, 0-2 YOE range."
+        },
+        {
+          "job_index": 3,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Student position at Apple in Herzliya, matches target roles, 0-2 YOE range."
+        },
+        {
+          "job_index": 4,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Student position at Earnix in Ramat Gan, matches software automation role, 0-2 YOE range."
+        },
+        {
+          "job_index": 5,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": false,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "Requires a minimum of 2 years of commercial experience, which exceeds the max_yoe of 2 or borders closely, but text explicitly states 'minimum of 2 years' which can fit; however, looking closer at Fetcherr role, it requires commercial experience while target includes entry level. Wait, min_yoe is 0, max_yoe is 2. 2 years fits 0-2 range. Let's re-verify: 'A minimum of 2 years' fits max_yoe=2. But wait, is it single specific job in target role and location? Yes, Netanya, Israel, AI Data Engineer. Let's approve if 2 <= 2."
+        },
+        {
+          "job_index": 6,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Multi-level opening starting from junior engineers in Tel-Aviv, matches software development role and 0-2 YOE."
+        },
+        {
+          "job_index": 7,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Intern role at Marvell Israel in Petah-Tikva, matches AI/ML role and 0-2 YOE."
+        },
+        {
+          "job_index": 8,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Intern role at Marvell Israel in Petah Tikva, matches 0-2 YOE."
+        },
+        {
+          "job_index": 9,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Intern role at Marvell Israel in Petah Tikva, matches 0-2 YOE."
+        },
+        {
+          "job_index": 10,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": false,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "Requires 2+ years of practical experience in Mobileye, title and description indicate experienced requirement above entry level."
+        },
+        {
+          "job_index": 11,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": false,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "Requires 2+ years of experience in developing DL algorithms."
+        },
+        {
+          "job_index": 12,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Mobileye Deep Learning Algorithm Engineer with M.Sc. required and no minimum years specified, matching 0-2 YOE."
+        },
+        {
+          "job_index": 13,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": false,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "Explicitly titled 'Experienced Deep Learning Algorithm Developer' and requires at least 2 years of industry experience."
+        },
+        {
+          "job_index": 14,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": false,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "Requires 2+ years of hands-on industry experience."
+        },
+        {
+          "job_index": 15,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "NOC Service Analyst is a Technical Support / Operations role, which is explicitly in excluded_roles."
+        },
+        {
+          "job_index": 16,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "Outstanding Graduate Algorithm Developer at Mobileye, matches target role and graduate/entry YOE."
+        },
+        {
+          "job_index": 17,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "IBM Research student position (MSc/PhD) matching 0-2 YOE range in Be'Er Sheva, Israel."
+        }
+      ],
+      "audit_status": "completed"
+    }
+  ]
+}

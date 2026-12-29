@@ -442,7 +442,7 @@ class JobLocationTests(unittest.TestCase):
         self.assertIn("Python Developer", prompt)
         self.assertFalse(evaluations[0]["approved"])
         self.assertFalse(evaluations[0]["is_matching_yoe"])
-
+     @patch.object(job_crawler, "USER_CONFIG", job_crawler.DEFAULT_CONFIG)
     def test_title_filter_rejects_seniority_and_configured_excluded_roles(self):
         for title in ("Senior Backend Engineer", "Lead Software Engineer"):
             with self.subTest(title=title):
@@ -461,7 +461,7 @@ class JobLocationTests(unittest.TestCase):
             "Technical Support Engineer",
             "https://jobs.example.com/jobs/support-engineer",
         ))
-
+     @patch.object(job_crawler, "USER_CONFIG", job_crawler.DEFAULT_CONFIG)
     def test_title_filter_keeps_non_senior_tech_roles_for_ai_verification(self):
         self.assertTrue(is_title_candidate(
             "Backend Engineer",

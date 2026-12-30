@@ -5,7 +5,16 @@ on:
     # Primary + backup off-peak triggers per window (UTC 06, 10, 14, 18 -> IL ~08, 12, 16, 20)
     # Avoids :00 queue congestion; backup runs only if the primary trigger was dropped
     - cron: '17,52 6,10,14,18 * * *'
-  workflow_dispatch: # Allows manual run at any time from GitHub UI
+  workflow_dispatch:
+    inputs:
+      test_email:
+        description: Send a test email only
+        type: boolean
+        default: false
+
+concurrency:
+  group: job-crawler-main
+  cancel-in-progress: false
 
 permissions:
   actions: read
@@ -21,6 +30,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          if [ "${{ inputs.test_email }}" = "true" ]; then
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if [ "${{ github.event_name }}" != "schedule" ]; then
             echo "should_run=true" >> "$GITHUB_OUTPUT"
             exit 0
@@ -102,6 +115,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: "gemini-flash-lite-latest"
         run: |
+          cp seen_jobs.json "$RUNNER_TEMP/before.json"
           python job_crawler.py
 
       - name: Commit and Push Runtime Data to Data Branch
@@ -138,3 +152,55 @@ jobs:
           name: daily-jobs-excel
           path: new_jobs_*.xlsx
           retention-days: 14
+      - name: Send Gmail alert
+        if: github.ref == 'refs/heads/main' && (steps.gate.outputs.should_run == 'true' || inputs.test_email == true)
+        env:
+          TEST_EMAIL: ${{ inputs.test_email }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: |
+          python -I - <<'PY'
+          import json, os, smtplib, ssl
+          from email.message import EmailMessage
+          from pathlib import Path
+          
+          test = os.getenv("TEST_EMAIL") == "true"
+          if test:
+              subject = "Job Tracker | Gmail test"
+              body = "הודעת הבדיקה נשלחה בהצלחה. הסריקה הבאה תדווח על משרות חדשות."
+          else:
+              before = json.loads((Path(os.environ["RUNNER_TEMP"]) / "before.json").read_text(encoding="utf-8"))
+              after = json.loads(Path("seen_jobs.json").read_text(encoding="utf-8"))
+              seen = {j["url"].strip() for j in before}
+              items = []
+              for j in after:
+                  url = j["url"].strip()
+                  if url in seen or not url.startswith(("https://", "http://")) or any(c.isspace() for c in url):
+                      continue
+                  seen.add(url)
+                  items.append(f"{j['company']} — {j['title']}\n{j.get('location') or 'Israel'}\n{url}")
+              if not items:
+                  print("No new jobs. No email sent.")
+                  raise SystemExit(0)
+              subject = f"Job Tracker | משרות חדשות ({len(items)})"
+              body = "\n\n".join(items)
+          account = os.getenv("GMAIL_ADDRESS", "").strip()
+          password = "".join(os.getenv("GMAIL_APP_PASSWORD", "").split())
+          if not account or not password:
+              print("::warning::Set GMAIL_ADDRESS and GMAIL_APP_PASSWORD in Actions secrets.")
+              raise SystemExit(1 if test else 0)
+          msg = EmailMessage()
+          msg["From"] = msg["To"] = account
+          msg["Subject"] = subject
+          msg.set_content(body + "\n\nhttps://programmerhana.github.io/tech-job-tracker-Israel/")
+          try:
+              with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=30) as smtp:
+                  smtp.login(account, password)
+                  smtp.send_message(msg, from_addr=account, to_addrs=[account])
+          except smtplib.SMTPAuthenticationError:
+              raise SystemExit("Gmail rejected login. Check the address and app password.") from None
+          except OSError:
+              raise SystemExit("Gmail delivery could not be confirmed. Check the inbox and Excel report.") from None
+          print("Gmail accepted the message.")
+          PY
+
